@@ -1,0 +1,161 @@
+{
+  "about": "Made-up books for the ?demo mode of Page Turner. None of them is real.",
+  "numFound": 12,
+  "docs": [
+    {
+      "key": "/works/DEMO1W",
+      "title": "Letters from a Wet Verandah",
+      "author_name": [
+        "Anjali Kurup"
+      ],
+      "first_publish_year": 2011,
+      "cover_i": 9001,
+      "subject": [
+        "Monsoons",
+        "Letters"
+      ]
+    },
+    {
+      "key": "/works/DEMO2W",
+      "title": "The Monsoon Clockmaker",
+      "author_name": [
+        "Farid Qureshi"
+      ],
+      "first_publish_year": 1987,
+      "cover_i": 9002,
+      "subject": [
+        "Clocks",
+        "Fiction"
+      ]
+    },
+    {
+      "key": "/works/DEMO3W",
+      "title": "Rain on the Tin Roof at Kottayam",
+      "author_name": [
+        "Meera Lobo"
+      ],
+      "first_publish_year": 2004,
+      "cover_i": 9003,
+      "subject": [
+        "Monsoons",
+        "Kerala"
+      ]
+    },
+    {
+      "key": "/works/DEMO4W",
+      "title": "Monsoon Arithmetic for Beginners",
+      "author_name": [
+        "Prakash Iyer"
+      ],
+      "first_publish_year": 2019,
+      "cover_i": 9004,
+      "subject": [
+        "Mathematics",
+        "Weather"
+      ]
+    },
+    {
+      "key": "/works/DEMO5W",
+      "title": "A Map of Small Rivers",
+      "author_name": [
+        "Tenzin Dolkar"
+      ],
+      "first_publish_year": 1996,
+      "cover_i": 9005,
+      "subject": [
+        "Rivers",
+        "Monsoons"
+      ]
+    },
+    {
+      "key": "/works/DEMO6W",
+      "title": "When the Clouds Came Early to Pune",
+      "author_name": [
+        "Rukmini Bose",
+        "Arun Bose"
+      ],
+      "first_publish_year": 1972,
+      "cover_i": 9006,
+      "subject": [
+        "Monsoons",
+        "Memoirs"
+      ]
+    },
+    {
+      "key": "/works/DEMO7W",
+      "title": "The Monsoon Kitchen Notebook",
+      "author_name": [
+        "Nadia Sheikh"
+      ],
+      "first_publish_year": 2015,
+      "cover_i": 9007,
+      "subject": [
+        "Cooking",
+        "Monsoons"
+      ]
+    },
+    {
+      "key": "/works/DEMO8W",
+      "title": "Paper Boats in the Gutter",
+      "author_name": [
+        "Joseph Mathew"
+      ],
+      "cover_i": 9008,
+      "subject": [
+        "Childhood",
+        "Monsoons"
+      ]
+    },
+    {
+      "key": "/works/DEMO9W",
+      "title": "Monsoon over the Deccan Plateau",
+      "first_publish_year": 1958,
+      "cover_i": 9009,
+      "subject": [
+        "Geography",
+        "Monsoons"
+      ]
+    },
+    {
+      "key": "/works/DEMO10W",
+      "title": "The Ferry at Dusk",
+      "author_name": [
+        "Kavitha Rao",
+        "Imran Ali",
+        "Sunil Das",
+        "Maria Pinto"
+      ],
+      "first_publish_year": 2008,
+      "cover_i": 9010,
+      "subject": [
+        "Monsoons",
+        "Short stories"
+      ]
+    },
+    {
+      "key": "/works/DEMO11W",
+      "title": "The Last Monsoon Train to Konkan",
+      "author_name": [
+        "Harpreet Gill"
+      ],
+      "first_publish_year": 2022,
+      "subject": [
+        "Railways",
+        "Monsoons"
+      ]
+    },
+    {
+      "key": "/works/DEMO12W",
+      "title": "Umbrellas for Hire",
+      "author_name": [
+        "Devika Nair"
+      ],
+      "first_publish_year": 1999,
+      "cover_i": 9012,
+      "subject": [
+        "Monsoons",
+        "Business"
+      ]
+    }
+  ]
+}

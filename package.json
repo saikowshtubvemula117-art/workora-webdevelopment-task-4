@@ -1,0 +1,11 @@
+{
+  "name": "page-turner",
+  "version": "1.0.0",
+  "description": "A page that searches the free Open Library catalogue and shows each book's cover, title, authors and first year, with sorting, a year filter, a loading state and clear error messages.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node check.mjs"
+  }
+}

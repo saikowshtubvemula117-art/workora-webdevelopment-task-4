@@ -1,0 +1,209 @@
+/* style.css: the look of Page Turner. It is all written for you: this task is about fetching data and
+   showing it. Read it to see the classes main.js gives each card. */
+
+:root {
+  --ink: #2a211b;
+  --muted: #6a5d52;
+  --paper: #faf6ef;
+  --card: #ffffff;
+  --line: #e7dfd2;
+  --accent: #8c3b2a;
+  --accent-dark: #6e2c1f;
+  --danger: #a3332b;
+  --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.top,
+main,
+.foot {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding-inline: 1.25rem;
+}
+
+.top {
+  padding-top: 1.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tagline {
+  margin: 0.25rem 0 1.25rem;
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------------------- the form and the controls */
+.search label,
+.control label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 40rem;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.65rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.search button,
+.retry {
+  padding: 0.65rem 1.3rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search button:hover,
+.retry:hover {
+  background: var(--accent-dark);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.control select,
+.control input {
+  padding: 0.45rem 0.6rem;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.control input {
+  width: 7rem;
+}
+
+.status {
+  margin: 1rem 0;
+  color: var(--muted);
+}
+
+.status[data-kind="error"] {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------- the results: main.js makes the cards */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  gap: 1.5rem 1.25rem;
+  margin: 0 0 3rem;
+  padding: 0;
+  list-style: none;
+}
+
+.results[aria-busy="true"] {
+  opacity: 0.45;
+}
+
+.book {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.book img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--line);
+  box-shadow: 0 10px 20px -14px rgb(42 33 27 / 0.6);
+}
+
+.book h3 {
+  margin: 0.55rem 0 0;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.book .by,
+.book .year {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.book a {
+  margin-top: 0.2rem;
+  font-size: 0.92rem;
+}
+
+.foot {
+  padding-bottom: 2.5rem;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.todo-note {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: #3a2a20;
+  color: #fff;
+}

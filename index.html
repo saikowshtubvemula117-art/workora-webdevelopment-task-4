@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Turner - find books in Open Library</title>
+  <meta name="description" content="Page Turner searches the free Open Library catalogue and shows covers, titles, authors and the year each book first came out.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="36" height="36"> Page Turner</a>
+    <p class="tagline">Find a book in Open Library, a free catalogue of millions of books.</p>
+  </header>
+
+  <main id="main">
+    <form id="search" class="search" role="search">
+      <label for="query">Title, author or subject</label>
+      <div class="search-row">
+        <input id="query" type="search" name="q" required autocomplete="off">
+        <button type="submit">Search</button>
+      </div>
+    </form>
+
+    <div id="controls" class="controls">
+      <div class="control">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="relevance">Best match</option>
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="title">Title, A to Z</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="from">From year</label>
+        <input id="from" type="number" min="1400" max="2100" inputmode="numeric">
+      </div>
+      <div class="control">
+        <label for="to">To year</label>
+        <input id="to" type="number" min="1400" max="2100" inputmode="numeric">
+      </div>
+    </div>
+
+    <p id="status" class="status" role="status">Type a title, an author or a subject, then press Search.</p>
+    <button id="retry" class="retry" type="button" hidden>Try again</button>
+    <ul id="results" class="results" aria-label="Books found"></ul>
+  </main>
+
+  <footer class="foot">
+    <p>Book details and covers come from <a href="https://openlibrary.org/">Open Library</a>. Add ?demo to the
+      address to try the page with made-up books and no internet.</p>
+  </footer>
+
+  <p id="todo-note" class="todo-note" hidden></p>
+</body>
+</html>
