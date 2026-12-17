@@ -1,0 +1,109 @@
+WORKORA TASK KIT
+Web Development - Task 4 of 7: Book Finder with a Public API
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will build a page that searches the free Open Library catalogue with
+fetch() and async/await, and shows each book as a card with its cover,
+title, authors and first year. It sorts and filters the results, shows a
+loading state, and says clearly when nothing matches or the search fails.
+Then you publish it.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 4-page-turner-guide.pdf
+    What you will build, what an API is and what Open Library answers,
+    building the search address, fetch with async and await, the loading,
+    empty and error states, cancelling an old search, covers and lazy
+    loading, sorting and filtering without a new search, a demo mode for
+    testing without the internet, step-by-step help for every TODO, testing,
+    publishing and the README.
+- starter/
+    The page to build on: index.html (TODO 1: the search form and the
+    controls), style.css (done), books.js (TODOs 2 to 4), api.js (TODOs 5
+    and 6), main.js (TODOs 7 and 8: the cards and the search),
+    sample-search.json and images/demo/ (made-up books for the demo mode),
+    check.mjs (node check.mjs), serve.mjs (node serve.mjs) and README.md
+    (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 4-page-turner-guide.pdf up to "Get the starter running".
+2.  Start the starter with node serve.mjs and open the page. Run node
+    check.mjs: 2 of the 21 checks pass at the start.
+3.  In index.html, write the search form and the controls (TODO 1).
+4.  In books.js and api.js, build the addresses, read the answer, sort,
+    filter and fetch (TODOs 2 to 6).
+5.  In main.js, build the cards and the search with its loading and error
+    states (TODOs 7 and 8). Test it with real searches, and with ?demo=slow
+    and ?demo=fail.
+6.  Fill in README.md, push the project to GitHub and turn on GitHub Pages
+    (or deploy it on Netlify).
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link and the live address of the page (GitHub Pages
+  or Netlify). Put the live address at the top of README.md as well.
+- Make your GitHub repository public and turn on GitHub Pages, then open
+  both links in a private (incognito) window before you submit. If either
+  shows "404", the reviewer cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] node check.mjs passes all 21 checks.
+[ ] A search shows covers, titles, authors and first years, and sorting and
+    the years work.
+[ ] Loading, no results and a failed search each show a clear message.
+[ ] README.md has the live address, a screenshot and what you learned.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Open Library: Search API
+    https://openlibrary.org/dev/docs/api/search
+    The search.json address, its parameters, and the fields each book can
+    have.
+- Open Library: Covers API
+    https://openlibrary.org/dev/docs/api/covers
+    Cover addresses by cover id, in the sizes S, M and L.
+- MDN: Using the Fetch API
+    https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+    Making a request, checking response.ok, and reading the JSON that comes
+    back.
+- MDN: async function
+    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+    What async and await do, and catching errors with try and catch.
+- MDN: AbortController
+    https://developer.mozilla.org/en-US/docs/Web/API/AbortController
+    Cancelling a fetch that is no longer needed.
+- MDN: Lazy loading
+    https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading
+    loading="lazy": pictures far down the page load only when they are
+    needed.
+- MDN: URLSearchParams
+    https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+    Building the part of an address after ?, with every value encoded.
+- GitHub Docs: Configuring a publishing source
+    https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+    Deploy from a branch: the main branch and the root folder, as the guide
+    shows.
+- Netlify Docs: Create deploys
+    https://docs.netlify.com/deploy/create-deploys/
+    Another way to publish: drag the folder onto Netlify, or connect the
+    repository.
+
+PLEASE NOTE
+-----------
+- The starter needs Node.js 20 or newer for its small web server and its
+  checks; the page itself runs in any modern browser. There are no npm
+  packages to install.
+- The search uses the free Open Library API, which needs no key and no
+  sign-up. The made-up books in sample-search.json are only for the demo
+  mode.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
